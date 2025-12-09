@@ -1,0 +1,87 @@
+(* Ocamlish Example Programs *)
+
+(* Example 1: Basic Arithmetic *)
+(* 2 + 3 * 4 evaluates to 14 *)
+
+(* Example 2: Functions *)
+(* (fun x -> x * 2) 21 evaluates to 42 *)
+
+(* Example 3: Let Bindings *)
+(* let x = 5 in x + 10 evaluates to 15 *)
+
+(* Example 4: Nested Let *)
+(* let a = 2 in let b = 3 in a * b evaluates to 6 *)
+
+(* Example 5: Higher-order Functions *)
+(* (fun x -> fun y -> x * y) 3 4 evaluates to 12 *)
+
+(* Example 6: Lists *)
+(* [1; 2; 3] is a list *)
+
+(* Example 7: Tuples *)
+(* (1, "hello", true) is a tuple *)
+
+(* Example 8: Conditionals *)
+(* if 5 > 3 then 100 else 200 evaluates to 100 *)
+
+(* Example 9: Boolean Operations *)
+(* true && false evaluates to false *)
+(* true || false evaluates to true *)
+
+(* Example 10: Recursive Factorial *)
+let rec factorial = fun n -> 
+  if n = 0 then 1 
+  else n * factorial (n - 1) 
+in factorial 5
+
+(* Result: 120 *)
+
+(* Example 11: Recursive Fibonacci *)
+let rec fibonacci = fun n ->
+  if n <= 1 then n
+  else fibonacci (n - 1) + fibonacci (n - 2)
+in fibonacci 8
+
+(* Result: 21 *)
+
+(* Example 12: Comparisons *)
+(* 5 > 3 evaluates to true *)
+(* 5 < 3 evaluates to false *)
+(* 5 = 5 evaluates to true *)
+(* 5 != 3 evaluates to true *)
+
+(* Example 13: Arithmetic Operations *)
+(* 20 / 4 evaluates to 5 *)
+(* 10 % 3 evaluates to 1 *)
+(* -5 evaluates to -5 *)
+
+(* Example 14: String Concatenation *)
+(* "Hello" + " " + "World" evaluates to "Hello World" *)
+
+(* Example 15: Pattern Matching *)
+match 5 with
+| 0 -> "zero"
+| 1 -> "one"
+| _ -> "other"
+
+(* Result: "other" *)
+
+(* Example 16: Currying *)
+let add = fun x -> fun y -> x + y in
+let add5 = add 5 in
+add5 10
+
+(* Result: 15 *)
+
+(* Example 17: Function Application *)
+(fun x -> x * x) 7
+
+(* Result: 49 *)
+
+(* Example 18: Multiple Operations *)
+let double = fun x -> x * 2 in
+let triple = fun x -> x * 3 in
+let x = 5 in
+double x + triple x
+
+(* Result: 25 *)

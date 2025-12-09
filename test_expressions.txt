@@ -1,0 +1,26 @@
+42
+3.14
+"hello world"
+true
+false
+2 + 3
+10 - 4
+5 * 6
+20 / 4
+true && false
+true || false
+5 > 3
+5 < 3
+5 = 5
+5 != 3
+let x = 10 in x + 5
+let a = 2 in let b = 3 in a * b
+(fun x -> x + 1) 5
+(fun x -> fun y -> x * y) 3 4
+[1; 2; 3]
+[]
+(1, 2, 3)
+()
+if 1 > 0 then "yes" else "no"
+let rec factorial = fun n -> if n = 0 then 1 else n * factorial (n - 1) in factorial 6
+quit
